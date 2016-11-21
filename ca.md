@@ -1,8 +1,8 @@
-"""This tutorial introduces Contractive auto-encoders (cA) using Theano.
+This tutorial introduces Contractive auto-encoders (cA) using Theano.
 
  They are based on auto-encoders as the ones used in Bengio et
  al. 2007.  An autoencoder takes an input x and first maps it to a
- hidden representation y = f_{\theta}(x) = s(Wx+b), parameterized by
+ hidden representation $$ y = f_{\theta}(x) = s(Wx+b) $$, parameterized by
  \theta={W,b}. The resulting latent representation y is then mapped
  back to a "reconstructed" vector z \in [0,1]^d in input space z =
  g_{\theta'}(y) = s(W'y + b').  The weight matrix W' can optionally be
@@ -12,8 +12,8 @@
  squared Frobenius norm of the Jacobian of the hidden mapping h with
  respect to the visible units yields the contractive auto-encoder:
 
-      - \sum_{k=1}^d[ x_k \log z_k + (1-x_k) \log( 1-z_k)]
-      + \| \frac{\partial h(x)}{\partial x} \|^2
+      $$ - \sum_{k=1}^d[ x_k \log z_k + (1-x_k) \log( 1-z_k)]
+      + \| \frac{\partial h(x)}{\partial x} \|^2 $$
 
  References :
    - S. Rifai, P. Vincent, X. Muller, X. Glorot, Y. Bengio: Contractive
@@ -27,4 +27,3 @@
    Training of Deep Networks, Advances in Neural Information Processing
    Systems 19, 2007
 
-"""
